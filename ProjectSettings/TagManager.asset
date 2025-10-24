@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BKG
+    uniqueID: 1988797539
+    locked: 0
+  - name: Mid_Card
+    uniqueID: 429333805
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Smoke
+    uniqueID: 879250485
+    locked: 0
+  - name: FRT
+    uniqueID: 2013996321
+    locked: 0
