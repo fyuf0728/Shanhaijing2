@@ -1,0 +1,17 @@
+DirectLine -- 地面引导线动画
+
+Light_Random -- 灯光闪烁动画
+
+Light_Sin -- 灯光规律性波动动画
+
+Move_Card -- 卡牌缓慢改变朝向动画
+
+PPT_maker -- 自动幻灯片放映动画
+
+Show_Image -- 透明度相关动画，包括全隐、全显、半隐等
+
+Simple_Text_Behavior -- 字符串自动换行
+
+Think_Bubble -- 对话框轮廓波动动画
+
+Time_Destroyer -- 计时销毁动画

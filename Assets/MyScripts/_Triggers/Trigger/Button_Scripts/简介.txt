@@ -1,0 +1,9 @@
+Board_Button 最基础的按钮。
+
+ClearAll_Button 强制触发子物体中所有按钮的Board的退出动画的按钮，一般挂载S0、S1这些文件夹下，Starter会用到。
+
+CollectAllCard_Button 检测一个按钮列表，检测到所有的按钮都被触发时才触发自己。作为集卡游戏的退出按钮。
+
+End_Button 结束幕的空按钮，负责触发Starter
+
+Time_Button 延时触发的空按钮

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &113533432789908788
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1483184177570268967}
+  - component: {fileID: 2546285391170984785}
+  m_Layer: 0
+  m_Name: "\u97F3\u6548\u7EC4\u4EF6"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1483184177570268967
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 113533432789908788}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -307.4, y: -136.6, z: -0.5745402}
+  m_LocalScale: {x: 500, y: 500, z: 500}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2546285391170984785
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 113533432789908788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e74d3c36576c784996efa6536bf95f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Click: 0
+  Distroy: 0
+  _savedPosition: {x: 13.600006, y: 30.40001, z: -0.5745402}
+  _editPosition: {x: -320.3, y: -142.8, z: -0.5745402}
+  SavePlayModePos: 0
+  SaveEditModePos: 0
+  ReturnToPlayModePos: 0
+  ReturnToEditModePos: 0
+  Debug_Print: 0
+  DoNotUnable: 0
+  audioClip: {fileID: 0}
+  mesh: {fileID: -4524404230070636372, guid: 9ef03399b5916aa4fab8feb52ff34835, type: 3}

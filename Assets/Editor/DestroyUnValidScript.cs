@@ -5,6 +5,17 @@ using System.Collections.Generic;
 
 public class DestroyUnValidScript : EditorWindow
 {
+	/*
+
+	这里是存储编辑器脚本的地方。
+
+	在调试bia'ji'qi
+
+
+	*/
+
+	/*
+
 	private static Transform[] GetChildren(GameObject target)
 	{
 		if (target == null) return null;
@@ -20,6 +31,22 @@ public class DestroyUnValidScript : EditorWindow
 		// 获取父物体
 		Transform father = target.transform.parent;
 		return father;
+	}
+
+
+	[MenuItem("Tools/所有线索视图位置保存")]
+	public static void Change_Edit_Mode()
+	{
+		// 进入线索视图的时候，在主世界的位置要保存
+		GameObject[] allObjects = GameObject.FindObjectsOfType<GameObject>();
+
+		foreach (GameObject obj in allObjects)
+		{
+			if (obj.GetComponent<Trigger_Board>() != null)
+			{
+				obj.GetComponent<Trigger_Board>().Set_Edit_Pos();
+			}
+		}
 	}
 
 	[MenuItem("Tools/把所有Show_Image父物体上Show_Image的isFather打开")]
@@ -109,10 +136,10 @@ public class DestroyUnValidScript : EditorWindow
 		foreach (GameObject obj in allObjects)
 		{
 			Debug.Log($"{obj.name} ", obj);
-			if (obj.GetComponent<Trigger_Multy_Button_Base>() != null)
+			if (obj.GetComponent<Trigger_Button_Base>() != null)
 			{
 				Debug.Log($"从 {obj.name} 移动Button进第二位", obj);
-				Component component = obj.GetComponent<Trigger_Multy_Button_Base>();
+				Component component = obj.GetComponent<Trigger_Button_Base>();
 				// 将组件移动到第一个位置（仅次于Transform）
 
 				if (component == null) continue;
@@ -129,48 +156,6 @@ public class DestroyUnValidScript : EditorWindow
 
 			}
 		}
-	}
-	[MenuItem("Tools/选中物体board全部编辑开始，归位现场")]
-	public static void Remove1()
-	{
-		foreach (GameObject obj in Selection.gameObjects)
-		{
-			if (obj.GetComponent<Trigger_Board>())
-			{
-				obj.GetComponent<Trigger_Board>().ReturnToPos = true;
-				obj.GetComponent<Trigger_Board>().DebugPos();
-				Debug.Log($"{obj.name} 归位完成！");
-			}
-		}
-
-	}
-	[MenuItem("Tools/选中物体board全部保存位置")]
-	public static void Remove2()
-	{
-		foreach (GameObject obj in Selection.gameObjects)
-		{
-			if (obj.GetComponent<Trigger_Board>())
-			{
-				obj.GetComponent<Trigger_Board>().SavePos = false;
-				obj.GetComponent<Trigger_Board>().DebugPos();
-			}
-		}
-
-		Debug.Log($"存储完成！");
-	}
-	[MenuItem("Tools/选中物体board全部编辑完成，回到编辑器")]
-	public static void Remove3()
-	{
-		foreach (GameObject obj in Selection.gameObjects)
-		{
-			if (obj.GetComponent<Trigger_Board>())
-			{
-				obj.GetComponent<Trigger_Board>().UndoReturn = true;
-				obj.GetComponent<Trigger_Board>().DebugPos();
-			}
-		}
-
-		Debug.Log($"回位完成！");
 	}
 	[MenuItem("Tools/合规化选中textMesh")]
 	public static void textMesh()
@@ -238,63 +223,6 @@ public class DestroyUnValidScript : EditorWindow
 
 		Debug.Log($"选中了 {selectedObjects.Count} 个名称包含'B'的对象");
 	}
-	/*
-	 * 
-	[MenuItem("Tools/替换选中对象的老旧按钮")]
-	public static void RemoveOldButtonsFromSelection()
-	{
-		int removedCount = 0;
-
-		foreach (GameObject obj in Selection.gameObjects)
-		{
-			int count = RemoveOldButtonsFromObject(obj);
-			removedCount += count;
-
-			if (count > 0)
-			{
-				Debug.Log($"从 {obj.name} 替换了 {count} 个老旧按钮", obj);
-			}
-		}
-
-		Debug.Log($"清理完成！共替换了 {removedCount} 个老旧按钮");
-	}
-	[MenuItem("Tools/替换所有老旧按钮")]
-	public static void RemoveAllOldButtons()
-	{
-		int removedCount = 0;
-
-		// 获取所有游戏对象
-		GameObject[] allObjects = GameObject.FindObjectsOfType<GameObject>();
-
-		foreach (GameObject obj in allObjects)
-		{
-			int count = RemoveOldButtonsFromObject(obj);
-			removedCount += count;
-
-			if (count > 0)
-			{
-				Debug.Log($"从 {obj.name} 替换了 {count} 个老旧按钮", obj);
-			}
-		}
-
-		Debug.Log($"清理完成！共替换了 {removedCount} 个老旧按钮");
-	}
-
-	private static int RemoveOldButtonsFromObject(GameObject obj)
-	{
-		int removedCount = 0;
-
-		// 找出所有丢失的脚本组件
-		if (obj.GetComponent<ThreeInterface_Button>() || obj.GetComponent<TwoInterface_Button>() || obj.GetComponent<Board_Button>())
-		{
-			removedCount++;
-			obj.AddComponent<Trigger_Multy_Button_Base>();
-		}
-
-		return removedCount;
-	}
-
-	*/
 
 	[MenuItem("Tools/一键清理/移除所有丢失的脚本")]
 	public static void RemoveAllMissingScripts()
@@ -436,5 +364,6 @@ public class DestroyUnValidScript : EditorWindow
 		GUILayout.Space(10);
 		GUILayout.Label("快捷键: Alt + M", EditorStyles.miniLabel);
 	}
+	*/
 }
 #endif

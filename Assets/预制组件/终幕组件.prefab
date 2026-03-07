@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6911257280083668893
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8316052341235701939}
+  - component: {fileID: 6209392385987913958}
+  m_Layer: 0
+  m_Name: "\u7EC8\u5E55\u7EC4\u4EF6"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8316052341235701939
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6911257280083668893}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 90.700005, y: 93.899994, z: 0}
+  m_LocalScale: {x: 0.97999996, y: 0.97999996, z: 0.97999996}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6209392385987913958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6911257280083668893}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6e580bfce1c7524688ab8a2587c56e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Click: 0
+  Distroy: 0
+  MyBoards:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  NextButtons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  DisableButtons: []
+  EnableButtons: []
+  DISABLE: 0
+  isAudio_Book: 0
+  NotReady: 0
+  OnlyOnce: 0
+  SpecialDistroy: 0
+  DestroyWithoutNext: 0
+  StartLifeTime: 0
+  End_Starter: {fileID: 0}
+  m: {fileID: 0}
+  Restart_Game: 0

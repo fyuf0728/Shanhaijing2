@@ -1,0 +1,17 @@
+Button_Link_Manager 组件连接器的代码
+
+Light_Board 挂载在灯上，以灯光亮灭作为动画的Board
+
+Road_Board 播放/停止路线引导动画的Board
+
+Show_Mesh 绘画出空物体（音效、空按钮）的小图标
+
+Simple_Rotation 顺时针旋转动画
+
+Smoke_Board 挂载在烟粒子上，负责在第二幕开启时关闭烟雾效果
+
+Sound_Board 播放音效
+
+Video_Board 播放视频
+
+Video_Skip_Board 跳过视频

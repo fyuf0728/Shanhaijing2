@@ -11,8 +11,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - DoNotSelect
+  - DoNotSelect&Invisible
   - 
   - 
   - 
@@ -41,11 +41,14 @@ TagManager:
   - name: BKG
     uniqueID: 1988797539
     locked: 0
-  - name: Mid_Card
+  - name: Back
     uniqueID: 429333805
     locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Fore
+    uniqueID: 2726234137
     locked: 0
   - name: Smoke
     uniqueID: 879250485
